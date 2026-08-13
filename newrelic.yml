@@ -1,0 +1,9 @@
+common:
+  license_key: 'HIDE_LICENSE_KEY'
+  app_name: 'Logback-Harvest-Test'
+  send_data_on_exit: true
+  application_logging:
+    enabled: true
+    forwarding:
+      enabled: true
+      max_samples_stored: 10000

@@ -1,0 +1,40 @@
+2026-08-13T15:30:14,620+0100 [69966 3] com.newrelic INFO: Writing to New Relic log file: /Users/cashby/NR Case Replication/350844/local test - Logback repro/logs/newrelic_agent.log
+2026-08-13T15:30:14,620+0100 [69966 3] com.newrelic INFO: JRE vendor Oracle Corporation version 26.0.1
+2026-08-13T15:30:14,620+0100 [69966 3] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 26.0.1+8-34
+2026-08-13T15:30:14,620+0100 [69966 3] com.newrelic INFO: OS Mac OS X version 26.6.1 arch aarch64
+2026-08-13T15:30:14,620+0100 [69966 3] com.newrelic INFO: Agent Host: C9H7LXWHQX IP: 192.168.1.25
+2026-08-13T15:30:14,621+0100 [69966 3] com.newrelic INFO: New Relic Agent v9.4.0 is initializing...
+2026-08-13T15:30:14,628+0100 [69966 3] com.newrelic INFO: AgentCollectionFactory: Using Caffeine 3.x for Java 26
+2026-08-13T15:30:14,844+0100 [69966 44] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-08-13T15:30:15,225+0100 [69966 3] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-08-13T15:30:15,226+0100 [69966 3] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-08-13T15:30:15,226+0100 [69966 3] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-08-13T15:30:15,226+0100 [69966 3] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-08-13T15:30:15,227+0100 [69966 3] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.eu01.nr-data.net:443
+2026-08-13T15:30:15,326+0100 [69966 3] com.newrelic INFO: Setting audit_mode to false
+2026-08-13T15:30:15,368+0100 [69966 3] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is /Users/cashby/NR Case Replication/350844/local test - Logback repro/./newrelic.yml
+2026-08-13T15:30:15,370+0100 [69966 3] com.newrelic INFO: New Relic Agent v9.4.0 has started
+2026-08-13T15:30:15,370+0100 [69966 3] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@2cdf8d8a
+2026-08-13T15:30:15,370+0100 [69966 3] com.newrelic INFO: Premain startup complete in 1,093ms
+2026-08-13T15:30:15,370+0100 [69966 3] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-08-13T15:32:15,380+0100 [69966 64] com.newrelic INFO: Host name is C9H7LXWHQX, display host C9H7LXWHQX for application Logback-Harvest-Test
+2026-08-13T15:32:15,382+0100 [69966 64] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-08-13T15:32:15,768+0100 [69966 64] com.newrelic INFO: Collector redirection to collector.eu01.nr-data.net:443
+2026-08-13T15:32:15,983+0100 [69966 64] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-08-13T15:32:15,984+0100 [69966 64] com.newrelic INFO: Agent run id: Bb6FgRv8QrPrAHlMihloxFdqfdXYAAIBAAAnIQEAARFOAgQZaMdqAwAFOS40LjAACkM5SDdMWFdIUVgAFExvZ2JhY2stSGFydmVzdC1UZXN0
+2026-08-13T15:32:15,984+0100 [69966 64] com.newrelic INFO: Agent 69966@C9H7LXWHQX/Logback-Harvest-Test connected to collector.eu01.nr-data.net:443
+2026-08-13T15:32:15,984+0100 [69966 64] com.newrelic INFO: Reporting to: https://one.eu.newrelic.com/redirect/entity/Nzk0OTQ1MHxBUE18QVBQTElDQVRJT058NDI2Mjk3MTk0
+2026-08-13T15:32:15,985+0100 [69966 64] com.newrelic INFO: Using region aware collector host: collector.eu01.nr-data.net
+2026-08-13T15:32:15,985+0100 [69966 64] com.newrelic INFO: Using region aware metric ingest URI: https://metric-api.eu01.nr-data.net/metric/v1
+2026-08-13T15:32:15,985+0100 [69966 64] com.newrelic INFO: Using region aware event ingest URI: https://insights-collector.eu01.nr-data.net/v1/accounts/events
+2026-08-13T15:32:15,986+0100 [69966 64] com.newrelic INFO: Using region aware collector host: collector.eu01.nr-data.net
+2026-08-13T15:32:15,987+0100 [69966 64] com.newrelic INFO: Using region aware metric ingest URI: https://metric-api.eu01.nr-data.net/metric/v1
+2026-08-13T15:32:15,987+0100 [69966 64] com.newrelic INFO: Using region aware event ingest URI: https://insights-collector.eu01.nr-data.net/v1/accounts/events
+2026-08-13T15:32:15,990+0100 [69966 64] com.newrelic INFO: JDBC Statement weak key caching is enabled. Using default Weak Keyed Cache for statementToParams.
+2026-08-13T15:32:15,990+0100 [69966 64] com.newrelic INFO: JDBC Statement weak key caching is enabled. Using default Weak Keyed Cache for statementToSql.
+2026-08-13T15:32:16,159+0100 [69966 64] com.newrelic INFO: Real user monitoring is enabled for application Logback-Harvest-Test. Auto instrumentation is enabled.
+2026-08-13T15:32:16,159+0100 [69966 64] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-08-13T15:32:16,161+0100 [69966 64] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-08-13T15:35:22,112+0100 [69966 33] com.newrelic.agent.HarvestServiceImpl INFO: Sending metrics for Logback-Harvest-Test immediately
+2026-08-13T15:35:22,291+0100 [69966 33] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-08-13T15:35:22,393+0100 [69966 33] com.newrelic.agent.core.CoreServiceImpl INFO: New Relic Agent has shutdown
